@@ -988,5 +988,25 @@
     "read_time": "8 min",
     "is_system_page": false,
     "preserve_styles": false
+  },
+  {
+    "id": "9b87b06d-dd06-44d9-b1e2-56dfb50bc708",
+    "slug": "defi-referral-program-retained-users",
+    "category": "DeFi Launch & Growth",
+    "status": "published",
+    "created_at": "2026-11-27T11:13:55.330Z",
+    "updated_at": "2026-11-27T11:13:55.330Z",
+    "featured_image": "https://mangabeira.net/media/defi-referral-program-retained-users-cover.png",
+    "author_name": "Gabriel Mangabeira",
+    "reading_time": null,
+    "tags": [
+      "DeFi referral program",
+      "retained users",
+      "referral reward design"
+    ],
+    "view_count": 0,
+    "read_time": "8 min",
+    "is_system_page": false,
+    "preserve_styles": false
   }
 ]
