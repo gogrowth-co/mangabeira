@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Four evidence blocks with what each records and what it cannot prove">
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+  <text x="48" y="92" font-family="Montserrat, Arial, sans-serif" font-size="52" font-weight="700" fill="#0A2540">Measure before tactics</text>
+  <text x="48" y="152" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="600" fill="#0A2540" letter-spacing="2">RECORDS</text>
+  <text x="860" y="152" font-family="Montserrat, Arial, sans-serif" font-size="22" font-weight="600" fill="#0A2540" letter-spacing="2">CANNOT PROVE</text>
+  <rect x="830" y="184" width="6" height="304" fill="#FFB800"/>
+
+  <text x="48" y="232" font-family="Montserrat, Arial, sans-serif" font-size="39" font-weight="600" fill="#0A2540">Product actions</text>
+  <text x="400" y="232" font-family="Inter, Arial, sans-serif" font-size="29" fill="#243446">Defined journey events</text>
+  <text x="860" y="232" font-family="Inter, Arial, sans-serif" font-size="22" fill="#435363">People or causality</text>
+  <line x1="48" y1="256" x2="1152" y2="252" stroke="#E5E9EE" stroke-width="1"/>
+
+  <text x="48" y="312" font-family="Montserrat, Arial, sans-serif" font-size="39" font-weight="600" fill="#0A2540">Acquisition</text>
+  <text x="400" y="312" font-family="Inter, Arial, sans-serif" font-size="29" fill="#243446">Queries, clicks, position</text>
+  <text x="860" y="312" font-family="Inter, Arial, sans-serif" font-size="22" fill="#435363">Demand or full data</text>
+  <line x1="48" y1="336" x2="1152" y2="340" stroke="#E5E9EE" stroke-width="1"/>
+
+  <text x="48" y="392" font-family="Montserrat, Arial, sans-serif" font-size="39" font-weight="600" fill="#0A2540">Activation</text>
+  <text x="400" y="392" font-family="Inter, Arial, sans-serif" font-size="29" fill="#243446">One named key event</text>
+  <text x="860" y="392" font-family="Inter, Arial, sans-serif" font-size="22" fill="#435363">The uninstrumented</text>
+  <line x1="48" y1="416" x2="1152" y2="428" stroke="#E5E9EE" stroke-width="1"/>
+
+  <text x="48" y="472" font-family="Montserrat, Arial, sans-serif" font-size="39" font-weight="600" fill="#0A2540">Retention</text>
+  <text x="400" y="472" font-family="Inter, Arial, sans-serif" font-size="29" fill="#243446">Returning cohorts</text>
+  <text x="860" y="472" font-family="Inter, Arial, sans-serif" font-size="22" fill="#435363">Humans behind wallets</text>
+
+  <text x="48" y="608" font-family="Inter, Arial, sans-serif" font-size="22" fill="#435363">GA4 + Search Console docs, 17 Dec 2026</text>
+</svg>

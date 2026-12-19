@@ -1008,5 +1008,26 @@
     "read_time": "8 min",
     "is_system_page": false,
     "preserve_styles": false
+  },
+  {
+    "id": "265518ee-d672-4cab-b21d-30cd953850fb",
+    "slug": "what-growth-audits-measure",
+    "category": "Web3 Growth Marketer's Resource Cluster",
+    "status": "published",
+    "created_at": "2026-12-19T08:28:47.716Z",
+    "updated_at": "2026-12-19T08:28:47.716Z",
+    "featured_image": "https://mangabeira.net/media/what-growth-audits-measure-cover.png",
+    "author_name": "Gabriel Mangabeira",
+    "reading_time": null,
+    "tags": [
+      "Web3 Growth",
+      "Analytics",
+      "Growth Strategy",
+      "Measurement"
+    ],
+    "view_count": 0,
+    "read_time": "7 min",
+    "is_system_page": false,
+    "preserve_styles": false
   }
 ]
