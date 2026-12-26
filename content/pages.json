@@ -340,8 +340,8 @@
     "category": "Arena: Weekly Protocol Audits",
     "status": "published",
     "created_at": "2026-08-06T20:51:00.955848+00:00",
-    "updated_at": "2026-08-06T20:51:00.506+00:00",
-    "featured_image": "https://hetemmltaoirimmoxzku.supabase.co/storage/v1/object/public/blog-images/arena-001-hyperliquid-hero.png",
+    "updated_at": "2026-12-26T03:13:37.878Z",
+    "featured_image": "https://mangabeira.net/media/hyperliquid-analysis-cover.png",
     "author_name": "Gabriel Mangabeira",
     "reading_time": null,
     "tags": [
@@ -353,7 +353,7 @@
     ],
     "view_count": 0,
     "is_featured": false,
-    "read_time": "14 min read",
+    "read_time": "8 min",
     "is_system_page": false,
     "preserve_styles": false
   },
